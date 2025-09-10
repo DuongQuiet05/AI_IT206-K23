@@ -1,0 +1,2 @@
+1.  Viết prompt: “Hãy hướng dẫn cách chuẩn bị một workshop cho sinh viên năm nhất.”
+2.  prompt chỉnh sửa: `Bạn là một người tổ chức sự kiện chuyên nghiệp, bạn hãy hướng dẫn cho sinh viên năm 2 về cách chuẩn bị một workshop nhỏ cho sinh viên năm nhất mới vào trường. Chỉ ra các công cụ có thể sử dụng, cách tổ chức phân công nhân sự như thế nào, làm sao để đánh giá. Sau đó, tạo một checklist chi tiết từng bước để thực hiện những điều đã đề xuất.`
